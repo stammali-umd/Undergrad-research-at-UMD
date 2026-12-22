@@ -7,3 +7,11 @@ Conducted time-series analysis to estimate the relationship between data center 
 
 
 [View Research Poster](Poster/poster.pdf)
+
+## Impacts of Atmospheric River Wind Speed on Rain-on-Snow Events
+FIRE Climate Computing, University of Maryland. Team: Theo Lumezi, Rafael Regalado, Tarun Tammali
+
+* Ran WRF simulations of a 2013 Arctic rain-on-snow event at 6 km resolution on NCAR's Derecho supercomputer
+* Mapped total precipitation and temperature in Python (Matplotlib, NumPy)
+
+[View Research Poster](Poster/rain-on-snow-poster.pdf)
